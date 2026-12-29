@@ -1,109 +1,127 @@
-<!DOCTYPE HTML>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashwin Suresh — Filmmaker &amp; Creative Director</title>
+  <meta name="description" content="Ashwin Suresh directs films, produces live broadcasts and builds software for production teams. Explore selected work and project credits.">
+  <meta property="og:image" content="site/stills/share.jpg">
+  <link rel="stylesheet" href="site/site.css">
+  <script defer src="site/films.js"></script>
+  <script defer src="site/site.js"></script>
+</head>
+<body id="top">
+  <main id="archive" tabindex="-1" aria-label="Archive">
+    <header><a class="identity" href="#top" aria-label="Ashwin Suresh — Home">
+            <img class="wordmark" src="site/ashwin_white.webp" alt="Ashwin Suresh Productions">
+          </a><a href="#top">← Back to portfolio</a></header>
+    <section id="films" class="block">
+      <div class="row">
+        <h2>Film index</h2>
+        <select id="role" aria-label="Filter by role"><option value="">All roles</option></select>
+      </div>
+      <div class="views" role="group" aria-label="Browse films">
+          <button id="all" aria-pressed="true">Film grid</button>
+          <button id="connections" aria-pressed="false">Co-directors</button>
+        </div>
+        <div id="grid"></div>
+        <div id="map" hidden>
+          <div>
+            <p class="label">Directed with Ashwin Suresh</p>
+            <div id="people"></div>
+          </div>
+          <svg id="lines" aria-hidden="true"></svg>
+          <div id="matches" aria-live="polite"></div>
+        </div>
+      <noscript><a href="https://www.youtube.com/@smilewithxo">View XO Collective on YouTube</a></noscript>
+    </section>
+    <section class="block" id="earlier">
+      <div class="archive-heading">
+        <h2>Earlier work</h2>
 
-<html>
-	<head>
-		<title>@ASHWINXSURESH Productions | Home</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	
-	<body class="landing is-preload">
-
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
-
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">@ASHWINXSURESH PRODUCTIONS</a></h1>
-						<nav id="nav">
-							<ul>
-								<li class="special">
-									<a href="#menu" class="menuToggle"><span>Menu</span></a>
-									<div id="menu">
-										<ul>
-											<li><a href="index.html">Home</a></li>
-											<li><a href="video.html">Videography</a></li>
-											<li><a href="photo.html">Photography</a></li>
-											<li><a href="graphic.html">Graphic Design</a></li>
-											<li><a href="about.html">About Us</a></li>
-										</ul>
-									</div>
-								</li>
-							</ul>
-						</nav>
-					</header>
-
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<img id="bannerlogo" src="images/LOGO 8.png"></img>
-						</div>
-						<a href="#one" class="more scrolly">Our Services</a>
-					</section>
-
-				<!-- One -->
-					<section id="one" class="wrapper alt style2">
-						<section class="spotlight">
-							<div class="image"><video autoplay loop muted><source src="./images/promo_small.mp4" type="video/mp4"></video></div><div class="content">
-								<h2>Videography & Livestreaming</h2>
-								<a href="video.html" class="button">More Work</a>
-							</div>
-						</section>
-						<section class="spotlight">
-							<div class="image"><video autoplay loop muted><source src="./images/photo_small.mp4" type="video/mp4"></video></div><div class="content">
-							<!-- <div class="image"><img src="images/photo.gif" alt="" /></div><div class="content"> -->
-								<h2>Photography</h2>
-								<a href="photo.html" class="button">More Work</a>
-							</div>
-						</section>
-						<section class="spotlight">
-							<div class="image"><img src="images/logo2.gif" alt="" /></div><div class="content">
-								<h2>Logo & Graphic Design</h2>
-								<a href="graphic.html" class="button">More Work</a>
-							</div>
-						</section>
-					</section>
-
-				<!-- CTA -->
-					<section id="cta" class="wrapper style4">
-						<div class="inner">
-							<header>
-								<h2>Get A Quote</h2>
-								<p>Contact us to see what services would best fit your needs and to get an estimate on how much it would cost.</p>
-							</header>
-							<ul class="actions stacked">
-								<li><a href="mailto:ashwins1205@gmail.com" class="button fit primary">Contact Us</a></li>
-								<li><a href="about.html" class="button fit">About Us</a></li>
-							</ul>
-						</div>
-					</section>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="icons">
-							<li><a href="https://twitter.com/ashwinxsuresh?lang=en" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.facebook.com/ashwinxsuresh" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="https://www.instagram.com/ashwinxsuresh/?hl=en" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="mailto:ashwins1205@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-						</ul>
-						<ul class="copyright">
-							<li>&copy; @ASHWINXSURESH PRODUCTIONS</li><li>Design: <a href="http://www.ashwinxsuresh.com">ASHWINXSURESH</a></li>
-						</ul>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-
+      </div>
+      <p class="archive-intro">Selected work in photography, broadcast, visual effects and live performance.</p>
+      <div id="early-links"></div>
+      <a href="https://www.youtube.com/@ashwinxsuresh/playlists" target="_blank" rel="noopener">Browse playlists on YouTube ↗</a>
+    </section>
+    <a class="return" href="#top">← Back to portfolio</a>
+  </main>
+  <main id="portfolio">
+    <section class="stage" aria-label="Featured films">
+      <div id="frames"></div>
+      <header>
+        <h1><a class="identity" href="#top" aria-label="Ashwin Suresh — Home">
+            <img class="wordmark" src="site/ashwin_white.webp" alt="Ashwin Suresh Productions">
+          </a></h1>
+        <nav aria-label="Main">
+          <a href="#work">Work</a><a href="#about">About</a><a href="#archive">Archive</a><a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div class="controls">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="label" id="meta"></p>
+          <h2 id="title"></h2>
+          <p id="byline"></p>
+        </div>
+        <div class="actions">
+          <button class="play" id="watch">Play film</button>
+          <button id="credits">My role <span aria-hidden="true">+</span></button>
+        </div>
+        <div class="step">
+          <span class="label" id="count"></span>
+          <button id="prev" aria-label="Previous film"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+          <button id="next" aria-label="Next film"><svg viewBox="0 0 24 24"><path d="M3 12H21m-8-8 8 8-8 8"/></svg></button>
+        </div>
+      </div>
+      <div id="strip" role="group" aria-label="Select a featured film"></div>
+    </section>
+    <section class="block info" id="about">
+      <div>
+        <h2>Ashwin Suresh</h2>
+        <p class="label">Filmmaker &amp; creative director<br>Technology consultant</p>
+      </div>
+      <div>
+        <p class="motive">I direct films and build tools that give crews more time to make them.</p>
+        <p>I run day-to-day operations at <a href="https://www.instagram.com/smilewithxo/">XO Collective</a>, which I co-founded with Charlie Hooper. Since 2024, I’ve directed or co-directed 11 music videos and edited all 11.</p>
+        <p>I also lead a team of security analysts. On set and in consulting, I write software to take repetitive work off the team’s plate.</p>
+      </div>
+      <div class="impact">
+        <div><strong>55+</strong><p>Dance competitions XO has filmed and streamed across 15+ states since 2023.</p></div>
+        <div><strong>3 days → ~4 hours</strong><p>I cut editing, graphics and setup time per competition with JavaScript tools I wrote for Adobe apps.</p></div>
+        <div><strong>~1 hour</strong><p>A weekly audit review used to take three to four hours. I built a dashboard that brought it down to about one.</p></div>
+      </div>
+    </section>
+    <section id="work" class="block">
+      <div class="row"><h2>Selected work</h2><a href="#archive">Archive ↗</a></div>
+      <div id="selected"></div>
+      <a class="more-work" href="#archive">Explore the full archive <span>↗</span></a>
+    </section>
+  </main>
+  <footer class="block" id="contact">
+    <h2 class="label">Contact</h2>
+    <a class="email" href="mailto:ashwinxsuresh@gmail.com">ashwinxsuresh<wbr>@gmail.com</a>
+    <div class="row">
+      <a href="https://www.instagram.com/ashwinxsuresh/">Instagram</a>
+      <a href="https://www.linkedin.com/in/ashwinxsuresh">LinkedIn</a>
+      <a href="https://www.youtube.com/@smilewithxo">YouTube</a>
+      <a href="https://www.tiktok.com/@ashwinxsuresh">TikTok</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="film-name">
+    <div class="row">
+      <h2 id="film-name"></h2>
+      <button id="close" autofocus aria-label="Close project">×</button>
+    </div>
+    <div id="media"></div>
+    <div class="details">
+      <p id="film-meta" class="label"></p>
+      <p id="film-role"></p>
+      <p id="story"></p>
+      <p id="with"></p>
+      <p id="note"></p>
+      <a id="youtube" target="_blank" rel="noopener">Open on YouTube</a>
+    </div>
+  </dialog>
+</body>
 </html>
