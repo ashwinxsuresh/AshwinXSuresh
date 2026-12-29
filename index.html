@@ -4,40 +4,68 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ashwin Suresh — Filmmaker &amp; Creative Director</title>
-  <meta name="description" content="Music videos, dance films and more by Ashwin Suresh, filmmaker and creative director in Dallas and New York.">
+  <meta name="description" content="Ashwin Suresh directs films, produces live broadcasts and builds software for production teams. Explore selected work and project credits.">
   <meta property="og:image" content="site/stills/share.jpg">
   <link rel="stylesheet" href="site/site.css">
   <script defer src="site/films.js"></script>
   <script defer src="site/site.js"></script>
 </head>
 <body id="top">
-  <main>
+  <main id="archive" tabindex="-1" aria-label="Archive">
+    <header><a class="identity" href="#top" aria-label="Ashwin Suresh — Home">
+            <img class="wordmark" src="site/ashwin_white.webp" alt="Ashwin Suresh Productions">
+          </a><a href="#top">← Back to portfolio</a></header>
+    <section id="films" class="block">
+      <div class="row">
+        <h2>Film index</h2>
+        <select id="role" aria-label="Filter by role"><option value="">All roles</option></select>
+      </div>
+      <div class="views" role="group" aria-label="Browse films">
+          <button id="all" aria-pressed="true">Film grid</button>
+          <button id="connections" aria-pressed="false">Co-directors</button>
+        </div>
+        <div id="grid"></div>
+        <div id="map" hidden>
+          <div>
+            <p class="label">Directed with Ashwin Suresh</p>
+            <div id="people"></div>
+          </div>
+          <svg id="lines" aria-hidden="true"></svg>
+          <div id="matches" aria-live="polite"></div>
+        </div>
+      <noscript><a href="https://www.youtube.com/@smilewithxo">View XO Collective on YouTube</a></noscript>
+    </section>
+    <section class="block" id="earlier">
+      <div class="archive-heading">
+        <h2>Earlier work</h2>
+
+      </div>
+      <p class="archive-intro">Selected work in photography, broadcast, visual effects and live performance.</p>
+      <div id="early-links"></div>
+      <a href="https://www.youtube.com/@ashwinxsuresh/playlists" target="_blank" rel="noopener">Browse playlists on YouTube ↗</a>
+    </section>
+    <a class="return" href="#top">← Back to portfolio</a>
+  </main>
+  <main id="portfolio">
     <section class="stage" aria-label="Featured films">
       <div id="frames"></div>
       <header>
-        <h1>
-          <svg viewBox="-24 -24 48 48" aria-hidden="true">
-            <g stroke="currentColor" stroke-width="4.5">
-              <path id="rays" d="M0 -23V23 M-23 0H23"/>
-              <use href="#rays" transform="rotate(22.5)"/>
-              <use href="#rays" transform="rotate(45)"/>
-              <use href="#rays" transform="rotate(67.5)"/>
-            </g>
-          </svg>
-          <span>Ashwin Suresh<small>Filmmaker &amp; Creative Director</small></span>
-        </h1>
+        <h1><a class="identity" href="#top" aria-label="Ashwin Suresh — Home">
+            <img class="wordmark" src="site/ashwin_white.webp" alt="Ashwin Suresh Productions">
+          </a></h1>
         <nav aria-label="Main">
-          <a href="#films">Films</a><a href="#about">About</a><a href="#contact">Contact</a>
+          <a href="#work">Work</a><a href="#about">About</a><a href="#archive">Archive</a><a href="#contact">Contact</a>
         </nav>
       </header>
       <div class="controls">
         <div aria-live="polite" aria-atomic="true">
           <p class="label" id="meta"></p>
           <h2 id="title"></h2>
+          <p id="byline"></p>
         </div>
         <div class="actions">
           <button class="play" id="watch">Play film</button>
-          <button id="credits">Credits <span aria-hidden="true">+</span></button>
+          <button id="credits">My role <span aria-hidden="true">+</span></button>
         </div>
         <div class="step">
           <span class="label" id="count"></span>
@@ -47,21 +75,26 @@
       </div>
       <div id="strip" role="group" aria-label="Select a featured film"></div>
     </section>
-    <section id="films" class="block">
-      <div class="row">
-        <h2>All films</h2>
-        <select id="role" aria-label="Filter by role"><option value="">All roles</option></select>
-      </div>
-      <div id="grid"></div>
-      <noscript><a href="https://www.youtube.com/@smilewithxo">View XO Collective on YouTube</a></noscript>
-    </section>
     <section class="block info" id="about">
-      <h2>About</h2>
       <div>
-        <p>I'm Ashwin, a filmmaker and creative director based in Dallas and New York. I direct, shoot, light, edit, color and do VFX.</p>
-        <p>I used to dance with Talaash and Saaya. Now I film the circuit. I also write software to speed up my edits.</p>
-        <p>I co-founded <a href="https://www.instagram.com/smilewithxo/">XO Collective</a> with Charlie Hooper. We made most of the films here together.</p>
+        <h2>Ashwin Suresh</h2>
+        <p class="label">Filmmaker &amp; creative director<br>Technology consultant</p>
       </div>
+      <div>
+        <p class="motive">I direct films and build tools that give crews more time to make them.</p>
+        <p>I run day-to-day operations at <a href="https://www.instagram.com/smilewithxo/">XO Collective</a>, which I co-founded with Charlie Hooper. Since 2024, I’ve directed or co-directed 11 music videos and edited all 11.</p>
+        <p>I also lead a team of security analysts. On set and in consulting, I write software to take repetitive work off the team’s plate.</p>
+      </div>
+      <div class="impact">
+        <div><strong>55+</strong><p>Dance competitions XO has filmed and streamed across 15+ states since 2023.</p></div>
+        <div><strong>3 days → ~4 hours</strong><p>I cut editing, graphics and setup time per competition with JavaScript tools I wrote for Adobe apps.</p></div>
+        <div><strong>~1 hour</strong><p>A weekly audit review used to take three to four hours. I built a dashboard that brought it down to about one.</p></div>
+      </div>
+    </section>
+    <section id="work" class="block">
+      <div class="row"><h2>Selected work</h2><a href="#archive">Archive ↗</a></div>
+      <div id="selected"></div>
+      <a class="more-work" href="#archive">Explore the full archive <span>↗</span></a>
     </section>
   </main>
   <footer class="block" id="contact">
@@ -71,18 +104,20 @@
       <a href="https://www.instagram.com/ashwinxsuresh/">Instagram</a>
       <a href="https://www.linkedin.com/in/ashwinxsuresh">LinkedIn</a>
       <a href="https://www.youtube.com/@smilewithxo">YouTube</a>
+      <a href="https://www.tiktok.com/@ashwinxsuresh">TikTok</a>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
   <dialog aria-labelledby="film-name">
     <div class="row">
       <h2 id="film-name"></h2>
-      <button id="close" autofocus aria-label="Close">×</button>
+      <button id="close" autofocus aria-label="Close project">×</button>
     </div>
     <div id="media"></div>
     <div class="details">
       <p id="film-meta" class="label"></p>
       <p id="film-role"></p>
+      <p id="story"></p>
       <p id="with"></p>
       <p id="note"></p>
       <a id="youtube" target="_blank" rel="noopener">Open on YouTube</a>
