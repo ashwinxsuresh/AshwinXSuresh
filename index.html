@@ -1,109 +1,88 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ashwin Suresh, filmmaker and creative director</title>
+<meta name="claude:search" content="Personal portfolio site of filmmaker and creative director Ashwin Suresh. Scrub across a wide frame to move through his music videos and dance films while the page takes each film's color, play any film, filter by what he did on it, and find contact details.">
+<meta name="description" content="Music videos, dance films and live productions directed, shot, edited and colored by Ashwin Suresh, co-founder of XO Collective.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Ashwin Suresh">
+<meta property="og:description" content="Filmmaker and creative director. Co-founder of XO Collective.">
+<meta property="og:image" content="https://www.ashwinxsuresh.com/site/stills/share.jpg">
+<meta property="og:url" content="https://www.ashwinxsuresh.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="site/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#films">Skip to films</a>
 
-<html>
-	<head>
-		<title>@ASHWINXSURESH Productions | Home</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	
-	<body class="landing is-preload">
+<header class="hero" id="top">
+  <h1>Ashwin <span>Suresh</span></h1>
+  <div class="scrub" id="scrub">
+    <button class="frame" id="frame" type="button" aria-label="Play film"></button>
+  </div>
+  <div class="strip" id="strip" role="group" aria-label="Choose a film"></div>
+  <div class="now">
+    <p class="who">Filmmaker and creative director.<br> Dallas and New York.</p>
+    <p class="film" id="now" aria-live="polite"></p>
+    <nav aria-label="Main"><a href="#films">Films</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+<main>
+  <div id="films"></div>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">@ASHWINXSURESH PRODUCTIONS</a></h1>
-						<nav id="nav">
-							<ul>
-								<li class="special">
-									<a href="#menu" class="menuToggle"><span>Menu</span></a>
-									<div id="menu">
-										<ul>
-											<li><a href="index.html">Home</a></li>
-											<li><a href="video.html">Videography</a></li>
-											<li><a href="photo.html">Photography</a></li>
-											<li><a href="graphic.html">Graphic Design</a></li>
-											<li><a href="about.html">About Us</a></li>
-										</ul>
-									</div>
-								</li>
-							</ul>
-						</nav>
-					</header>
+  <section class="all" aria-labelledby="all-h">
+    <h2 id="all-h">Everything, by what I did</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter films by what I did"></div>
+    <ul class="grid" id="grid"></ul>
+  </section>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<img id="bannerlogo" src="images/LOGO 8.png"></img>
-						</div>
-						<a href="#one" class="more scrolly">Our Services</a>
-					</section>
+  <section class="about" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">I direct, shoot, light, edit, color and do the VFX. Usually several of those on the same film.</h2>
+    <div class="cols">
+      <div>
+        <h3>XO Collective</h3>
+        <p>I co-founded XO with Charlie Hooper. It has a core of about 20 people and a network of about 200, and most of the films here were made with them.</p>
+        <p><a href="https://www.instagram.com/smilewithxo/">@smilewithxo</a></p>
+      </div>
+      <div>
+        <h3>Dance</h3>
+        <p>I used to compete, on Talaash and then Saaya. Now I film the circuit: live broadcasts for 55+ competitions in 15+ states.</p>
+      </div>
+      <div>
+        <h3>Code</h3>
+        <p>I have a software engineering background, so I build my own tools. My Adobe scripts cut a competition edit from three days to four hours.</p>
+      </div>
+      <div>
+        <h3>Seen in</h3>
+        <p>XO footage is in Netflix’s <cite>Best of the Best</cite> and <cite>Bollywood Dance U</cite>.</p>
+        <p>Earlier ad work: <a href="https://www.youtube.com/watch?v=0iLL_01m-m4">Yubo</a>, <a href="https://www.youtube.com/watch?v=5gtQ5Yaoi5k">Kuii</a> and <a href="https://www.youtube.com/watch?v=Zt8Z4sLnqFU">Hook’d Magazine</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
 
-				<!-- One -->
-					<section id="one" class="wrapper alt style2">
-						<section class="spotlight">
-							<div class="image"><video autoplay loop muted><source src="./images/promo_small.mp4" type="video/mp4"></video></div><div class="content">
-								<h2>Videography & Livestreaming</h2>
-								<a href="video.html" class="button">More Work</a>
-							</div>
-						</section>
-						<section class="spotlight">
-							<div class="image"><video autoplay loop muted><source src="./images/photo_small.mp4" type="video/mp4"></video></div><div class="content">
-							<!-- <div class="image"><img src="images/photo.gif" alt="" /></div><div class="content"> -->
-								<h2>Photography</h2>
-								<a href="photo.html" class="button">More Work</a>
-							</div>
-						</section>
-						<section class="spotlight">
-							<div class="image"><img src="images/logo2.gif" alt="" /></div><div class="content">
-								<h2>Logo & Graphic Design</h2>
-								<a href="graphic.html" class="button">More Work</a>
-							</div>
-						</section>
-					</section>
+<footer class="contact" id="contact">
+  <h2 class="sr">Contact</h2>
+  <a class="mail" href="mailto:ashwinxsuresh@gmail.com">ashwinxsuresh<wbr>@gmail.com</a>
+  <ul>
+    <li><a href="https://www.instagram.com/ashwinxsuresh/">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/in/ashwinxsuresh">LinkedIn</a></li>
+    <li><a href="https://www.youtube.com/@smilewithxo">YouTube</a></li>
+    <li><a href="#top">Back to top</a></li>
+  </ul>
+</footer>
 
-				<!-- CTA -->
-					<section id="cta" class="wrapper style4">
-						<div class="inner">
-							<header>
-								<h2>Get A Quote</h2>
-								<p>Contact us to see what services would best fit your needs and to get an estimate on how much it would cost.</p>
-							</header>
-							<ul class="actions stacked">
-								<li><a href="mailto:ashwins1205@gmail.com" class="button fit primary">Contact Us</a></li>
-								<li><a href="about.html" class="button fit">About Us</a></li>
-							</ul>
-						</div>
-					</section>
+<dialog id="player" aria-labelledby="p-title">
+  <div class="p-bar"><p id="p-title"></p><a id="p-link" href="#">Open on YouTube</a><button id="p-close" type="button">Close</button></div>
+  <div class="p-video" id="p-video"></div>
+</dialog>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="icons">
-							<li><a href="https://twitter.com/ashwinxsuresh?lang=en" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.facebook.com/ashwinxsuresh" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="https://www.instagram.com/ashwinxsuresh/?hl=en" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="mailto:ashwins1205@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-						</ul>
-						<ul class="copyright">
-							<li>&copy; @ASHWINXSURESH PRODUCTIONS</li><li>Design: <a href="http://www.ashwinxsuresh.com">ASHWINXSURESH</a></li>
-						</ul>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-
+<noscript><p class="nojs">The films are at <a href="https://www.youtube.com/@smilewithxo">youtube.com/@smilewithxo</a>.</p></noscript>
+<script src="site/films.js"></script>
+<script src="site/site.js"></script>
+</body>
 </html>
