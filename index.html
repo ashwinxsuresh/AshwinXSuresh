@@ -1,88 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Ashwin Suresh, filmmaker and creative director</title>
-<meta name="claude:search" content="Personal portfolio site of filmmaker and creative director Ashwin Suresh. Scrub across a wide frame to move through his music videos and dance films while the page takes each film's color, play any film, filter by what he did on it, and find contact details.">
-<meta name="description" content="Music videos, dance films and live productions directed, shot, edited and colored by Ashwin Suresh, co-founder of XO Collective.">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Ashwin Suresh">
-<meta property="og:description" content="Filmmaker and creative director. Co-founder of XO Collective.">
-<meta property="og:image" content="https://www.ashwinxsuresh.com/site/stills/share.jpg">
-<meta property="og:url" content="https://www.ashwinxsuresh.com/">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="site/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site/site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashwin Suresh — Filmmaker &amp; Creative Director</title>
+  <meta name="description" content="Music videos, dance films and more by Ashwin Suresh, filmmaker and creative director in Dallas and New York.">
+  <meta property="og:image" content="site/stills/share.jpg">
+  <link rel="stylesheet" href="site/site.css">
+  <script defer src="site/films.js"></script>
+  <script defer src="site/site.js"></script>
 </head>
-<body>
-<a class="skip" href="#films">Skip to films</a>
-
-<header class="hero" id="top">
-  <h1>Ashwin <span>Suresh</span></h1>
-  <div class="scrub" id="scrub">
-    <button class="frame" id="frame" type="button" aria-label="Play film"></button>
-  </div>
-  <div class="strip" id="strip" role="group" aria-label="Choose a film"></div>
-  <div class="now">
-    <p class="who">Filmmaker and creative director.<br> Dallas and New York.</p>
-    <p class="film" id="now" aria-live="polite"></p>
-    <nav aria-label="Main"><a href="#films">Films</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </div>
-</header>
-
-<main>
-  <div id="films"></div>
-
-  <section class="all" aria-labelledby="all-h">
-    <h2 id="all-h">Everything, by what I did</h2>
-    <div class="filters" id="filters" role="group" aria-label="Filter films by what I did"></div>
-    <ul class="grid" id="grid"></ul>
-  </section>
-
-  <section class="about" id="about" aria-labelledby="about-h">
-    <h2 id="about-h">I direct, shoot, light, edit, color and do the VFX. Usually several of those on the same film.</h2>
-    <div class="cols">
-      <div>
-        <h3>XO Collective</h3>
-        <p>I co-founded XO with Charlie Hooper. It has a core of about 20 people and a network of about 200, and most of the films here were made with them.</p>
-        <p><a href="https://www.instagram.com/smilewithxo/">@smilewithxo</a></p>
+<body id="top">
+  <main>
+    <section class="stage" aria-label="Featured films">
+      <div id="frames"></div>
+      <header>
+        <h1>
+          <svg viewBox="-24 -24 48 48" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="4.5">
+              <path id="rays" d="M0 -23V23 M-23 0H23"/>
+              <use href="#rays" transform="rotate(22.5)"/>
+              <use href="#rays" transform="rotate(45)"/>
+              <use href="#rays" transform="rotate(67.5)"/>
+            </g>
+          </svg>
+          <span>Ashwin Suresh<small>Filmmaker &amp; Creative Director</small></span>
+        </h1>
+        <nav aria-label="Main">
+          <a href="#films">Films</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div class="controls">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="label" id="meta"></p>
+          <h2 id="title"></h2>
+        </div>
+        <div class="actions">
+          <button class="play" id="watch">Play film</button>
+          <button id="credits">Credits <span aria-hidden="true">+</span></button>
+        </div>
+        <div class="step">
+          <span class="label" id="count"></span>
+          <button id="prev" aria-label="Previous film"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+          <button id="next" aria-label="Next film"><svg viewBox="0 0 24 24"><path d="M3 12H21m-8-8 8 8-8 8"/></svg></button>
+        </div>
       </div>
-      <div>
-        <h3>Dance</h3>
-        <p>I used to compete, on Talaash and then Saaya. Now I film the circuit: live broadcasts for 55+ competitions in 15+ states.</p>
+      <div id="strip" role="group" aria-label="Select a featured film"></div>
+    </section>
+    <section id="films" class="block">
+      <div class="row">
+        <h2>All films</h2>
+        <select id="role" aria-label="Filter by role"><option value="">All roles</option></select>
       </div>
+      <div id="grid"></div>
+      <noscript><a href="https://www.youtube.com/@smilewithxo">View XO Collective on YouTube</a></noscript>
+    </section>
+    <section class="block info" id="about">
+      <h2>About</h2>
       <div>
-        <h3>Code</h3>
-        <p>I have a software engineering background, so I build my own tools. My Adobe scripts cut a competition edit from three days to four hours.</p>
+        <p>I'm Ashwin, a filmmaker and creative director based in Dallas and New York. I direct, shoot, light, edit, color and do VFX.</p>
+        <p>I used to dance with Talaash and Saaya. Now I film the circuit. I also write software to speed up my edits.</p>
+        <p>I co-founded <a href="https://www.instagram.com/smilewithxo/">XO Collective</a> with Charlie Hooper. We made most of the films here together.</p>
       </div>
-      <div>
-        <h3>Seen in</h3>
-        <p>XO footage is in Netflix’s <cite>Best of the Best</cite> and <cite>Bollywood Dance U</cite>.</p>
-        <p>Earlier ad work: <a href="https://www.youtube.com/watch?v=0iLL_01m-m4">Yubo</a>, <a href="https://www.youtube.com/watch?v=5gtQ5Yaoi5k">Kuii</a> and <a href="https://www.youtube.com/watch?v=Zt8Z4sLnqFU">Hook’d Magazine</a>.</p>
-      </div>
+    </section>
+  </main>
+  <footer class="block" id="contact">
+    <h2 class="label">Contact</h2>
+    <a class="email" href="mailto:ashwinxsuresh@gmail.com">ashwinxsuresh<wbr>@gmail.com</a>
+    <div class="row">
+      <a href="https://www.instagram.com/ashwinxsuresh/">Instagram</a>
+      <a href="https://www.linkedin.com/in/ashwinxsuresh">LinkedIn</a>
+      <a href="https://www.youtube.com/@smilewithxo">YouTube</a>
+      <a href="#top">Back to top ↑</a>
     </div>
-  </section>
-</main>
-
-<footer class="contact" id="contact">
-  <h2 class="sr">Contact</h2>
-  <a class="mail" href="mailto:ashwinxsuresh@gmail.com">ashwinxsuresh<wbr>@gmail.com</a>
-  <ul>
-    <li><a href="https://www.instagram.com/ashwinxsuresh/">Instagram</a></li>
-    <li><a href="https://www.linkedin.com/in/ashwinxsuresh">LinkedIn</a></li>
-    <li><a href="https://www.youtube.com/@smilewithxo">YouTube</a></li>
-    <li><a href="#top">Back to top</a></li>
-  </ul>
-</footer>
-
-<dialog id="player" aria-labelledby="p-title">
-  <div class="p-bar"><p id="p-title"></p><a id="p-link" href="#">Open on YouTube</a><button id="p-close" type="button">Close</button></div>
-  <div class="p-video" id="p-video"></div>
-</dialog>
-
-<noscript><p class="nojs">The films are at <a href="https://www.youtube.com/@smilewithxo">youtube.com/@smilewithxo</a>.</p></noscript>
-<script src="site/films.js"></script>
-<script src="site/site.js"></script>
+  </footer>
+  <dialog aria-labelledby="film-name">
+    <div class="row">
+      <h2 id="film-name"></h2>
+      <button id="close" autofocus aria-label="Close">×</button>
+    </div>
+    <div id="media"></div>
+    <div class="details">
+      <p id="film-meta" class="label"></p>
+      <p id="film-role"></p>
+      <p id="with"></p>
+      <p id="note"></p>
+      <a id="youtube" target="_blank" rel="noopener">Open on YouTube</a>
+    </div>
+  </dialog>
 </body>
 </html>
