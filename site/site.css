@@ -287,3 +287,39 @@ iframe { width: 100%; height: 100%; border: 0 }
   #archive header { font-size: 12px }
   #archive .wordmark { width: 112px }
 }
+
+/* Keep the portfolio and archive on the same center line on phones. */
+@media(max-width: 760px) {
+  main, footer, dialog { text-align: center }
+  header, #work .row, #films .row, .archive-heading {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  h1, nav, #meta, .actions, .step, .views, .more-work, footer .row {
+    justify-content: center;
+  }
+  #meta::before { content: none }
+  #title { margin-left: 0; font-size: min(16vw, 11svh); overflow-wrap: anywhere }
+  #byline, .info p, .project p, .archive-intro { margin-inline: auto }
+  .step { position: static; margin-top: 14px; gap: 16px }
+  .step button { width: 44px }
+  #count { display: none }
+  #strip { margin: 0; padding: 0 }
+  #strip button { flex-basis: calc((100% - 20px) / 3) }
+  #strip img { height: 16vw }
+  .more-work { gap: .4em }
+  .email { font-size: 8vw }
+  footer a:last-child { flex-basis: 100%; margin-left: 0 }
+  #role { max-width: 100%; text-align: center }
+  article button + button { text-align: center }
+  article button + button::after { float: none; margin-left: .4em }
+  #early-links a { grid-template-columns: 1fr; gap: 4px; position: relative; padding-inline: 24px }
+  #early-links span:last-child { grid-area: auto; position: absolute; right: 0; top: calc(50% - .6em) }
+  dialog .row { padding-inline: 8px }
+  dialog h2 { flex: 1; margin-left: 44px; overflow-wrap: anywhere }
+}
+@media(max-width: 680px) {
+  #people button { justify-content: center; text-align: center }
+  #matches button { grid-template-columns: 25% 1fr 25%; text-align: center }
+}
